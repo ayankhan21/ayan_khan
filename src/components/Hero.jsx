@@ -66,6 +66,8 @@ const Hero = () => {
                             </a>
                             <a
                                 href="https://drive.google.com/file/d/1PDO2Y5JJ9W8K4yzE_gwCIGqhVak1ekVZ/view?usp=sharing"
+                                target="_blank"
+                                rel="noopener noreferrer"
                                 download
                                 className="resume-btn"
                                 style={{
