@@ -65,7 +65,7 @@ const Hero = () => {
                                 Get In Touch <ArrowRight size={20} />
                             </a>
                             <a
-                                href="https://drive.google.com/file/d/1LC5nwMY5otLTs7b_yLng64sj913Z5wfg/view?usp=drive_link"
+                                href="https://drive.google.com/file/d/1PDO2Y5JJ9W8K4yzE_gwCIGqhVak1ekVZ/view?usp=sharing"
                                 download
                                 className="resume-btn"
                                 style={{
