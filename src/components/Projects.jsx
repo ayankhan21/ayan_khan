@@ -90,6 +90,18 @@ const projects = [
         links: []
     },
     {
+        title: 'Old Phone, New Life',
+        tagline: 'An old Android phone turned into a riding navigation device and a retro desk clock.',
+        tags: ['Claude Code', 'Android'],
+        why: 'I had an old Android phone lying around and wanted to put it to use instead of letting it sit in a drawer.',
+        decisions: [
+            'Built it with Claude Code.',
+            'Re-purposed the phone as a CarPlay-style navigation device for riding.',
+            'When not in use for navigation, it switches to working as a retro desk clock.'
+        ],
+        links: []
+    },
+    {
         title: 'Interview Prep Kanban',
         tagline: 'A personal board that keeps me accountable.',
         tags: ['Kanban', 'LLM', 'Cloudflare Workers', 'Cloudflare D1'],
