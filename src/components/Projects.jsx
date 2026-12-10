@@ -7,12 +7,25 @@ const projects = [
         title: 'Concurrent Event Streaming Platform (mini-Kafka)',
         tagline: 'A Kafka-inspired distributed event streaming system.',
         tags: ['Java', 'gRPC', 'React', 'Server-Sent Events', 'Docker'],
-        why: 'I built it in Java with gRPC streams to understand real-world concurrency and partitioning models.',
+        why: 'A ground-up implementation of an event streaming system modeled after Apache Kafka, built to deeply understand partition-based message routing, consumer group coordination, and high-throughput concurrency under real load.',
         decisions: [
-            'Use in-memory append-only partition logs, tuned thread pools and gRPC streaming, reaching 100k+ events/min with sub-5ms p50 latency.',
-            'Implement consumer groups with independent offset tracking and partition-parallel fetch pipelines.',
-            'Build a real-time monitoring UI (React + Server-Sent Events) showing producer rate, per-partition throughput and consumer lag.',
-            'Containerize the services with Docker and provide one-command demo scripts for reproducible local runs.'
+            'Sustained 3M events/min at 1.5 ms p50 publish latency, peaking at 515K events/s, using segmented append-only logs, group commit, tuned thread pools, and gRPC streaming.',
+            'Engineered crash-safe storage with CRC-checked recovery and fsync controls; every acknowledged event survived repeated kill -9 tests of the broker.',
+            'Built consumer groups with broker-coordinated rebalancing, fenced offset commits, and partition-parallel fetch pipelines, with consumer failover losing zero records.',
+            'Designed a real-time React + Server-Sent Events dashboard and containerized all services with Docker Compose for one-command reproducible demos.'
+        ],
+        links: []
+    },
+    {
+        title: 'Convention Centre Listing App',
+        tagline: 'A government platform for Bangalore residents to find and book community convention centres.',
+        tags: ['React', 'Cloudflare Workers', 'Postgres', 'Cloudflare R2'],
+        why: 'Built for a government body so residents of Bangalore can check availability at community convention centres and request bookings, while management gets one place to run it all.',
+        decisions: [
+            'Let residents check convention centre availability and request a booking.',
+            'Build a full CRM for management to approve, edit and handle bookings, and manage listings.',
+            'Decide the infrastructure based on the location of the actual users.',
+            'Keep security the top priority throughout, since it handles public resident data and a government-run booking workflow.'
         ],
         links: []
     },
@@ -66,17 +79,6 @@ const projects = [
         ]
     },
     {
-        title: 'Interview Prep Kanban',
-        tagline: 'A personal board that keeps me accountable.',
-        tags: ['Kanban', 'LLM', 'Cloudflare Workers', 'Cloudflare D1'],
-        why: 'I wanted something that kept me in interview-prep mode without relying on willpower alone.',
-        decisions: [
-            'Pre-plan an itinerary for every single day, so there is never a "what should I do today?" moment.',
-            'Add LLM support to help me work through the plan and stay on track.'
-        ],
-        links: []
-    },
-    {
         title: 'Life-Automation Scripts',
         tagline: 'Bash scripts that remove small daily frictions.',
         tags: ['Bash', 'Automation'],
@@ -84,6 +86,17 @@ const projects = [
         decisions: [
             'A workday launcher that opens all my work apps and starts my local server in one go.',
             'A script that runs every day and collects my work commits into a log, so I can see what I have been building at work.'
+        ],
+        links: []
+    },
+    {
+        title: 'Interview Prep Kanban',
+        tagline: 'A personal board that keeps me accountable.',
+        tags: ['Kanban', 'LLM', 'Cloudflare Workers', 'Cloudflare D1'],
+        why: 'I wanted something that kept me in interview-prep mode without relying on willpower alone.',
+        decisions: [
+            'Pre-plan an itinerary for every single day, so there is never a "what should I do today?" moment.',
+            'Add LLM support to help me work through the plan and stay on track.'
         ],
         links: []
     }
