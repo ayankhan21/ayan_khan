@@ -58,7 +58,7 @@ const Hero = () => {
                             border: 'var(--ink-border)',
                             boxShadow: 'var(--hard-shadow)'
                         }}>
-                            I'm a software engineer who loves apps that work at scale, and I'm always digging into how planet-scale apps actually run. When I'm not building, I'm usually riding, working out, or playing badminton or football.
+                            I'm a software engineer who loves apps that work at scale, and I'm always digging into how planet-scale apps actually run. When I'm not building, I'm usually riding, working out, playing badminton or football.
                         </p>
                         <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
                             <a href="#contact" className="btn" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
