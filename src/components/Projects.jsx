@@ -9,7 +9,7 @@ const projects = [
         tags: ['Java', 'gRPC', 'React', 'Server-Sent Events', 'Docker'],
         why: 'A ground-up implementation of an event streaming system modeled after Apache Kafka, built to deeply understand partition-based message routing, consumer group coordination, and high-throughput concurrency under real load.',
         decisions: [
-            'Sustained 3M events/min at 1.5 ms p50 publish latency, peaking at 515K events/s, using segmented append-only logs, group commit, tuned thread pools, and gRPC streaming.',
+            'Sustained 10M events/min at under 2 ms p50 publish latency, peaking at 800K+ events/s, using segmented append-only logs, group commit, dedicated I/O thread pools, and gRPC streaming.',
             'Engineered crash-safe storage with CRC-checked recovery and fsync controls; every acknowledged event survived repeated kill -9 tests of the broker.',
             'Built consumer groups with broker-coordinated rebalancing, fenced offset commits, and partition-parallel fetch pipelines, with consumer failover losing zero records.',
             'Designed a real-time React + Server-Sent Events dashboard and containerized all services with Docker Compose for one-command reproducible demos.'
